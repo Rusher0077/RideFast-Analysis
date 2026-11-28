@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+data/
+dashboard_data/
+*.csv
+*.pdf
+
+profile_output.txt
+validation_report.txt
+cleaning_log.txt
+.ipynb_checkpoints/
